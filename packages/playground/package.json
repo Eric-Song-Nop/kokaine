@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "@bjorn3/browser_wasi_shim": "0.4.2",
-    "@codingame/monaco-vscode-editor-api": "25.1.2",
+    "@codingame/monaco-vscode-editor-api": "40.1.1",
     "@fontsource-variable/ibm-plex-sans": "5.2.8",
     "@fontsource-variable/jetbrains-mono": "5.2.8",
     "lz-string": "1.5.0",
